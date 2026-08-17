@@ -1,0 +1,35 @@
+/* sm */
+
+@media screen and (min-width: 640px) {
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+  .stats-cards {
+    grid-template-areas: "card-1 card-2 card-3";
+    gap: 1.5rem;
+  }
+  .fs-md-18 {
+    font-size: 1.125rem;
+  }
+
+  .card-activities {
+    grid-template-areas:
+      "recent-activities card-table card-table  "
+      "monthly-bills card-table card-table "
+      "budget-card card-income-expenses  payment-options "
+      "budget-card card-account-summary  payment-options";
+  }
+}
+
+/* lg */
+@media screen and (min-width: 1024px) {
+}
+
+/* xl */
+@media screen and (min-width: 1280px) {
+}
+
+/* xxl */
+@media screen and (min-width: 1536px) {
+}
